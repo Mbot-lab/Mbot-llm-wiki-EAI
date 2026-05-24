@@ -1,0 +1,120 @@
+# 多源素材注册表
+# 所有素材源在此注册，Agent 通过此文件发现和定位素材
+# 引用格式：source_id:path/to/file
+
+sources:
+  # ===== 核心主源 =====
+  - id: xbotics-embodied-guide
+    type: git_repo
+    path: ./sources/xbotics-embodied-guide/
+    repo: https://github.com/Xbotics-Embodied-AI-club/Xbotics-Embodied-Guide
+    description: "Xbotics 社区具身智能学习指南 — 核心参考源，包含10条学习路线、5大前沿综述、基础教程"
+    license: CC-BY-4.0
+    status: active
+    priority: primary
+    mapping:
+      papers: files/source/
+      tutorials: files/foundations/
+      interviews: files/interviews/
+      docs: docs/
+      roadmaps: docs/2-roadmaps/
+      people: docs/8-people/
+      overview: docs/1-embodied-overview/
+      classical: docs/4-classical/
+      sota: docs/5-sota/
+    stats:
+      total_files: 283
+      key_content:
+        - "10条学习路线（RL/IL/3D视觉/规划/导航/力控/VLA/Sim2Real/世界模型/数据飞轮）"
+        - "5篇前沿综述（VLA/Diffusion Policy/VLA+RL/Sim2Real/SFT）"
+        - "13篇基础教程（Transformer/Diffusion/Isaac/MuJoCo/Genesis/Gazebo）"
+        - "120位领域人物名录"
+
+  # ===== 补充知识源 =====
+  - id: embodied-ai-guide
+    type: git_repo
+    path: ./sources/embodied-ai-guide/
+    repo: https://github.com/tianxingchen/Embodied-AI-Guide
+    description: "百科全书式具身智能中文知识库 — 7大篇章覆盖实践/认知/算法/基础设施/控制/硬件 + RoboTwin 2.0 实践教程"
+    license: Non-Commercial
+    status: active
+    priority: secondary
+    mapping:
+      practice: docs/2-practice/
+      cognition: docs/3-cognition/
+      algorithms: docs/4-algorithms/
+      infrastructure: docs/5-infrastructure/
+      control: docs/6-control/
+      hardware: docs/7-hardware/
+    stats:
+      stars: 13800
+      key_content:
+        - "RoboTwin 2.0 实践教程（数据采集→训练→评测完整流程）"
+        - "7大篇章百科覆盖（算法/控制/硬件/基础设施）"
+        - "方向性资料 + 社区 + 实验室 + 会议期刊 + 年度趋势"
+
+  - id: awesome-embodied-ai
+    type: git_repo
+    path: ./sources/awesome-embodied-ai/
+    repo: https://github.com/wadeKeith/Awesome-Embodied-AI
+    description: "330+ 精选具身智能论文/数据集/仿真器索引 — 10大主题覆盖感知/大脑模型/VLA/RL/安全/仿真器"
+    license: MIT
+    status: active
+    priority: secondary
+    mapping:
+      surveys: README.md#surveys
+      vla: README.md#vla-models
+      brain: README.md#brain-models
+      rl: README.md#embodied-ai-and-rl
+      safety: README.md#safety
+      simulators: README.md#simulators-datasets-toolkits
+
+  - id: awesome-robotics-manipulation
+    type: git_repo
+    path: ./sources/awesome-robotics-manipulation/
+    repo: https://github.com/BaiShuanghao/Awesome-Robotics-Manipulation
+    description: "机器人操作领域论文/基准/数据集 — 全链条（抓取→灵巧操作→规划→动作建模→瓶颈→应用）"
+    license: MIT
+    status: active
+    priority: secondary
+    mapping:
+      tasks: docs/manipulation-tasks.md
+      planning: docs/high-level-planning.md
+      action: docs/low-level-action.md
+      bottlenecks: docs/bottlenecks.md
+      benchmarks: docs/simulators-benchmarks.md
+
+  # ===== 工具/框架源 =====
+  - id: lerobot-docs
+    type: git_repo
+    path: ./sources/lerobot-docs/
+    repo: https://github.com/huggingface/lerobot
+    description: "HuggingFace LeRobot 官方文档 — 机器人学习框架，含数据集、训练、部署"
+    license: Apache-2.0
+    status: planned
+    priority: secondary
+    mapping:
+      docs: docs/
+      examples: examples/
+      configs: lerobot/common/configs/
+
+  - id: arxiv-robotics
+    type: web
+    url: https://arxiv.org/list/cs.RO/recent
+    description: "ArXiv 机器人学最新论文 — 持续跟踪前沿研究"
+    status: planned
+    priority: secondary
+    mapping:
+      recent: cs.RO
+      categories: [cs.RO, cs.CV, cs.AI, cs.LG]
+
+  # ===== 用户自建素材 =====
+  - id: user-notes
+    type: local
+    path: ./sources/user-notes/
+    description: "用户自建笔记和素材 — 个人学习笔记、实验记录、博客素材等"
+    status: active
+    priority: primary
+    mapping:
+      notes: ""
+      experiments: experiments/

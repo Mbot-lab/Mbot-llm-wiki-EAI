@@ -21,6 +21,7 @@
 | [Sim2Real](wiki/concepts/paradigm-sim2real.md) | paradigm | 仿真到现实迁移范式 | Isaac Gym, Genesis |
 | [世界模型](wiki/concepts/paradigm-world-model.md) | paradigm | 机器人世界模型范式 | Dreamer, UniSim |
 | [LeRobot](wiki/concepts/framework-lerobot.md) | framework | HuggingFace 机器人学习框架 | ACT, Diffusion Policy |
+| [Agentic Coding 工具生态](wiki/concepts/tools-agentic-coding.md) | tools | AI Agent 驱动的编程工具与插件生态 | Claude Code, Cursor, DeepScientist |
 
 ## Comparisons（对比页）
 
@@ -28,6 +29,7 @@
 |------|---------|---------|
 | [VLA 技术路线对比](wiki/comparisons/compare-vla-approaches.md) | OpenVLA vs RT-2 vs Octo | OpenVLA, RT-2, Octo |
 | [仿真平台对比](wiki/comparisons/compare-sim-platforms.md) | Isaac Gym vs MuJoCo vs Genesis | Isaac Gym, MuJoCo, Genesis |
+| [大模型选型对比](wiki/comparisons/compare-llm-models.md) | 国际/国内模型价格与能力 | Claude, GPT, DeepSeek, Qwen |
 
 ## Summaries（摘要页）
 
@@ -39,7 +41,7 @@
 
 | 页面 | 所属路线 | 难度 | 前置知识 |
 |------|---------|------|---------|
-| （待创建后填充） | | | |
+| [第一周：掌握 Agentic 工具链](tasks/challenges/task-week1-agentic-tools.md) | Week 1 | beginner | 无 |
 
 ## Roadmaps（路线页）
 
@@ -62,4 +64,4 @@
 
 ---
 
-*最后更新：2026-05-24 | 页面总数：9 | 素材源：5（2 active, 3 planned）*
+*最后更新：2026-05-24 | 页面总数：11 | 素材源：5（2 active, 3 planned）*

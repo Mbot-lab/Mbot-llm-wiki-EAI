@@ -15,3 +15,14 @@
 - 创建 3 个路线页面（模仿学习/强化学习/VLA）
 - 创建 CONTRIBUTING.md + PR/Issue 模板
 - 创建 4 个 EAI Skills（paper-ingest/task-assign/wiki-lint/knowledge-graph）
+
+## [2026-05-24] Ingest | 第一周任务 + Agentic 工具资料
+
+- 创建第一周任务页：tasks/challenges/task-week1-agentic-tools.md
+  - 5 个子任务：观看实验室分享 / 安装 Agentic 编程工具 / 理解大模型生态 / 安装 Skill 插件 / 产出技术博客
+  - 包含实验室分享视频（B站 BV1dVG766Eb7）和 agentic-md-for-dummies 仓库引用
+  - 3 道核心思考题（架构判断力/工程决策力/前沿洞察力）
+  - 学员资料与笔记区（支持追加格式）
+- 创建概念页：wiki/concepts/tools-agentic-coding.md（Agentic Coding 工具生态）
+- 创建对比页：wiki/comparisons/compare-llm-models.md（大模型选型对比）
+- 更新 index.md：新增 2 个 wiki 页面 + 1 个任务页面条目（页面总数 9→11）

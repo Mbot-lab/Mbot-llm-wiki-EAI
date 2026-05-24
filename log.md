@@ -26,3 +26,11 @@
 - 创建概念页：wiki/concepts/tools-agentic-coding.md（Agentic Coding 工具生态）
 - 创建对比页：wiki/comparisons/compare-llm-models.md（大模型选型对比）
 - 更新 index.md：新增 2 个 wiki 页面 + 1 个任务页面条目（页面总数 9→11）
+
+## [2026-05-24] Create | 新成员参与指南
+
+- 创建 HOW-TO-JOIN.md：面向新成员的参与指南
+  - Step 1：获取资料（飞书学习路线 + 知识库使用指南 + GitHub 仓库）
+  - Step 2：结合需求安排学习（每周学习主题 + 三种任务类型 + 每周产出）
+  - Step 3：微信群交流 + 公众号投稿（审核流程 + 署名规范）
+- 更新 index.md：添加项目文档索引

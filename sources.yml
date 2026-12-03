@@ -108,6 +108,15 @@ sources:
       recent: cs.RO
       categories: [cs.RO, cs.CV, cs.AI, cs.LG]
 
+  - id: botstest
+    type: web
+    url: https://botstest.com/
+    description: "具身智能学习素材入口：可按任务查找机器人学习路线、模型、数据集和评测基准"
+    status: planned
+    priority: secondary
+    mapping:
+      roadmaps: https://botstest.com/roadmaps/learn/
+
   # ===== 用户自建素材 =====
   - id: user-notes
     type: local
